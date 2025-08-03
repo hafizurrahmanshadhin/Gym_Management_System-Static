@@ -1,0 +1,1165 @@
+@media screen and (max-width: 1400px) {
+  :root {
+    --heading-one: 50px;
+    --heading-two: 35px;
+    --heading-three: 25px;
+    --heading-four: 20px;
+  }
+
+  .container {
+    max-width: 1320px;
+    padding: 0 40px;
+  }
+
+  .header-navitem-wrapper {
+    gap: 120px;
+  }
+
+  .testimonial-content-wrapper {
+    padding: 20px 15px 20px 123px;
+  }
+
+  .hero-right-slider .swiper-pagination-1 {
+    bottom: -30px;
+  }
+
+  /* about page */
+  .content-card-bg {
+    width: 65%;
+  }
+
+  .single-counter-wrapepr.border-right {
+    padding-right: 80px;
+    margin-right: 80px;
+  }
+
+  .hero-left-title {
+    max-width: 520px;
+  }
+
+  .hero-left-content {
+    max-width: 600px;
+  }
+  .profile-info-right {
+    margin-left: 140px;
+}
+.profile-photo-upload {
+  padding: 45px 120px;
+}
+
+/* profile page */
+
+.profile-img-wrapper .profile-img {
+  width: 300px;
+  height: 300px;
+}
+.profile-top {
+  top: -163px;
+  left: 70px;
+}
+.profile-img-edit {
+  width: 47px;
+  height: 47px;
+  right: 4px;
+  bottom: 48.3px;
+}
+.plan-no h2 {
+  font-size: 50px;
+}
+.plan-no {
+  margin-right: 20px;
+  min-width: 60px;
+}
+.profile-details {
+  padding-bottom: 100px;
+}
+
+}
+
+@media screen and (max-width: 1200px) {
+  :root {
+    --heading-one: 45px;
+    --heading-two: 30px;
+    --heading-four: 18px;
+    --text-size: 16px;
+    --text-big: 18px;
+    --sec-padding: 100px 0;
+    --sec-padding-top: 100px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .hero-left-content {
+    max-width: 550px;
+  }
+
+  .hero-left-title .heading-one img {
+    width: 1em;
+    bottom: -11px;
+  }
+
+  .header-navitem-wrapper {
+    gap: 80px;
+  }
+
+  .navbar-nav {
+    gap: 15px;
+  }
+
+  .logo-img img,
+  .footer-logo img {
+    width: 130px;
+  }
+
+  .mfp-wrap {
+
+    width: 500px;
+  }
+  .schedule-calendar-wrapper .datepicker-inline {
+    padding:40px;
+  }
+  .schedule-left-wrapper {
+    padding: 150px 100px 150px 0px;
+  }
+
+  .testimonial-area {
+    padding: 100px 0 100px;
+  }
+
+  .testimonial-slider-btn.swiper-button-next,
+  .testimonial-slider-btn.swiper-button-prev {
+    top: -84px;
+    width: 45px;
+    height: 45px;
+  }
+
+  /* about page */
+  .content-card-bg {
+    width: 80%;
+  }
+
+  .content-card {
+    margin: 100px 0;
+    padding: 75px 0;
+  }
+  
+  .single-counter-wrapepr.border-right {
+    padding-right: 50px;
+    margin-right: 50px;
+  }
+
+  /* testimonial page */
+
+  .testimonial-content-wrapper,
+  .testimonial-content-wrapper.testimonial-page {
+    padding: 30px 50px;
+  }
+
+  /* Contact Page */
+  .contact-us.sec-padding-top {
+    padding-bottom: 50px;
+  }
+
+  /* Login Page */
+  .login-area {
+    background: var(--offwhite-bg);
+    padding: 100px 0px;
+  }
+
+  .password-toggler {
+    width: 18px;
+    height: 18px;
+    transform: translateY(-70%);
+  }
+
+  /* Trainer profile */
+  .trainer-social-links {
+    justify-content: flex-start !important;
+    margin-top: 16px;
+  }
+
+  .plan-list-wrapper {
+    margin-bottom: 24px;
+  }
+
+  .suppliment-card-img img {
+    width: 150px;
+  }
+
+  .trainer-info.static-info {
+    padding-bottom: 15px;
+  }
+
+/* multistep form */
+.form-block {
+  max-width: 900px;
+}
+
+.form-block-inner {
+  padding: 10px 150px 94px;
+}
+.multistep-form-area {
+  padding: 100px 0;
+}
+
+/* profile page */
+
+.profile-img-edit {
+  width: 40px;
+  height: 40px;
+  right: 5px;
+  bottom: 43px;
+}
+
+.profile-img-wrapper .profile-img {
+  width: 260px;
+  height: 260px;
+}
+.profile-top {
+  top: -145px;
+}
+
+.profile-info-right {
+  margin-left: 100px;
+}
+.profile-photo-upload {
+  padding: 25px 100px;
+}
+.page-hero.profile-page {
+  min-height: 300px;
+}
+.workout-card .btn-style-three, .workout-card .cs-btn-pri {
+  min-width: 100%;
+}
+
+}
+
+@media screen and (max-width: 992px) {
+  :root {
+    --heading-one: 35px;
+    --heading-two: 25px;
+    --heading-three: 20px;
+  }
+
+  .mb-64px {
+    margin-bottom: 40px;
+  }
+
+  .navbar-toggler:focus {
+    box-shadow: none;
+    border: 1px solid var(--theme-orange);
+  }
+
+  .header-nav-list {
+    align-items: flex-start;
+  }
+
+  .header-navitem-wrapper {
+    padding: 30px 10px;
+  }
+
+  .header-login-reg {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+    margin-top: 30px;
+  }
+
+  .hero-right-slider,
+  .hero-left-content {
+    display: flex;
+    align-items: center;
+    max-width: 100%;
+    flex-direction: column;
+  }
+
+  .mySwiper-wrapper {
+    max-width: 450px;
+  }
+
+  .mySwiper-wrapper {
+    padding-bottom: 50px;
+  }
+
+  .hero-right-slider {
+    margin-bottom: 40px;
+  }
+  .datepicker-inline {
+    max-width:600px;
+  }
+ #datepicker {
+    display: flex;
+    justify-content: center;
+    min-height: 540px;
+}
+.schedule-calendar-wrapper .datepicker-inline {
+  padding: 30px;
+}
+  .mfp-wrap {
+
+    width: 400px;
+  }
+
+  .homepage-hero-content {
+    flex-direction: column-reverse;
+  }
+
+  .hero-left-title {
+    max-width: 500px;
+  }
+
+  .hero-subscribe-form {
+    max-width: 650px;
+  }
+
+  .hero-left-content {
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .homepage-hero {
+    padding-top: 60px;
+  }
+
+  .schedule-calendar-wrapper {
+    margin-top: 40px;
+  }
+
+  .subscription-service-item:hover {
+    border: transparent;
+  }
+
+  .schedule-left-wrapper {
+    border-radius: 8px;
+  }
+
+  .testimonial-slider-btn.swiper-button-next,
+  .testimonial-slider-btn.swiper-button-prev {
+    top: -57px;
+  }
+
+  .testimonial-slider-img {
+    padding: 16px;
+  }
+
+  .footer-newsletter {
+    padding-bottom: 50px;
+  }
+
+  .social-icons.footer-social-icons {
+    justify-content: flex-start;
+  }
+
+  .footer-logo,
+  .footer-list-wrapper {
+    margin-bottom: 40px;
+  }
+
+  .footer-newsletter .heading-two {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .footer-newsletter-form-wrapper {
+    justify-content: center;
+  }
+
+  .text-tablet-center {
+    text-align: center;
+  }
+
+  .hero-subscribe-form form {
+    text-align: center;
+  }
+
+  .footer-newsletter .heading-two {
+    margin-bottom: 35px;
+  }
+
+  .footer-list-wrapper .heading-four {
+    margin-bottom: 20px;
+  }
+
+  .schedule-left-banner {
+    display: none;
+  }
+
+  .schedule-left-wrapper {
+    background: url("../images/schedule-banner.jpg") no-repeat center center / cover;
+    overflow: hidden;
+    z-index: 0;
+  }
+
+  .schedule-left-wrapper:after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background: linear-gradient(130deg,
+        #000 -9.61%,
+        rgba(0, 0, 0, 0.78) 32.21%,
+        rgba(0, 0, 0, 0.44) 83.79%,
+        rgba(0, 0, 0, 0) 102.31%);
+    z-index: -1;
+  }
+
+  .schedule-left-wrapper {
+    padding: 100px 100px 100px 16px;
+  }
+
+  .schedule-left-wrapper p {
+    max-width: 500px;
+  }
+
+  /* about page */
+  .content-card-bg,
+  .content-card-bg.alternative-style {
+    border-radius: 0px;
+    width: 100%;
+  }
+  .instructor-content-wrapper {
+    
+    margin-top:300px;
+
+  }
+  .content-card {
+    margin: 75px 0;
+    padding: 50px 0;
+  }
+
+  .card-content {
+    padding: 40px;
+    max-width: 85%;
+    margin: auto;
+  }
+
+  .counter-wrapper {
+    padding: 30px;
+  }
+
+  .single-counter-wrapepr.border-right {
+    border: none;
+    margin-right: 20px;
+    padding-right: 20px;
+  }
+
+  .social-icons.about-card-icons {
+    justify-content: flex-start;
+  }
+
+  .trainer-gallery-wrapper {
+    gap: 20px;
+  }
+
+  .gallery-style-one {
+    grid-template-columns: 60% 40%;
+  }
+
+  .gallery-style-two {
+    grid-template-columns: 50% 50%;
+  }
+
+  .gallery-style-three {
+    grid-template-columns: 40% 60%;
+  }
+
+  .gallery-style-one,
+  .gallery-style-two,
+  .gallery-style-three {
+    grid-template-rows: 100%;
+    grid-column-gap: 20px;
+  }
+
+  .single-trainer-details img {
+    height: 300px;
+    object-position: top;
+  }
+
+  .trainer-info {
+    bottom: 10px;
+    width: calc(100% - 20px);
+    left: 10px;
+    opacity: 100%;
+  }
+
+  .single-trainer-details:hover .trainer-info {
+    bottom: 10px;
+  }
+
+  /* Contact page */
+
+  .contact-form-content {
+    gap: 60px;
+  }
+
+  .contact-link-iconbox .contact-icon img {
+    width: 35px;
+  }
+
+  /* login page */
+
+  .contact-form-content.login-form {
+    gap: 0;
+  }
+
+  /* Trainer Profile */
+  .trainer-single-left img {
+    height: 500px;
+  }
+
+  .traniner-single-right {
+    padding-left: 15px;
+  }
+
+  .qualifications-list-icon {
+    width: 14px;
+    height: 14px;
+    margin-right: 10px;
+  }
+
+  /* multistep form */
+
+  .form-block {
+    max-width: 90%;
+    min-height: 800px;
+  }
+  .form-block-inner {
+    padding: 10px 110px;
+}
+
+.form-header {
+  margin: 30px 0 50px;
+}
+
+.multistep-form-area {
+  padding: 75px 0;
+}
+
+/* result page */
+.header-admin-option {
+  display:none!important;
+}
+.header-admin-option.mobile-option,.header-admin-option.profile-page {
+
+  display:flex!important;
+}
+.header-admin-option.profile-page {
+  margin:0;
+}
+.header-admin-option.mobile-option {
+  margin:0 20px 0 auto;
+}
+.fitness-tiles-grid {
+  gap: 0px;
+  margin: 40px 0 50px;
+}
+.fitness-tiles,.fitness-journey {
+  padding: 70px 0;
+}
+.itness-tiles-row [class*='col-'] {
+  padding:10px!important;
+}
+.fitness-social-links .social-icons {
+  margin-left: 30px;
+}
+
+.header-admin-option .admin-option {
+  top: 59px;
+  right: -18px;
+}
+.header-admin-option .admin-option a {
+  padding: 10px;
+}
+.header-admin-option .admin-option {
+  min-width: 110px;
+}
+.profile-info-right {
+  margin-left: 0px;
+  margin-top: 50px;
+}
+
+.profile-info-wrapper {
+  padding: 0 50px;
+}
+.profile-top {
+  top: -108px;
+}
+.profile-basic {
+  margin-bottom: 40px;
+  width: 100%;
+}
+.profile-info-left {
+  margin-top: 180px;
+}
+.profile-img-wrapper .profile-img {
+  width: 200px;
+  height: 200px;
+}
+.profile-img-edit {
+  width: 30px;
+  height: 30px;
+  right: 5px;
+  bottom: 34px;
+}
+.profile-img-edit .profile-edit-icon {
+  width: 14px;
+  height: 14px;
+}
+
+.profile-info-left {
+  margin-top: 140px;
+}
+
+.profile-photo-upload {
+  padding: 25px 50px;
+}
+.workout-card .btn-style-three, .workout-card .cs-btn-pri {
+  min-width: 200px;
+}
+
+.workout-cards {
+  display: flex;
+  justify-content:space-between;
+}
+.workout-cards .workout-card {
+  margin-bottom:0!important;
+  width:48%;
+}
+
+.workout-card {
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 16px -2px rgba(59, 59, 59, 0.15);
+}
+.plan-no h2 {
+  font-size: 40px;
+}
+.back-home {
+
+  margin-right:50px;
+
+}
+
+}
+
+@media screen and (max-width: 768px) {
+  :root {
+    --text-size: 14px;
+    --sec-padding: 60px 0;
+    --sec-padding-top: 60px;
+    --text-big: 16px;
+  }
+
+  .text-tabletsm-center {
+    text-align: center;
+  }
+
+  .mb-64px {
+    margin-bottom: 30px;
+  }
+
+  .nice-select span.current {
+    margin-top: px;
+  }
+
+  .cs-btn-pri {
+    min-width: 200px;
+    padding: 12px 0;
+  }
+
+  .homepage-hero {
+    padding: 60px 0;
+  }
+
+  .mfp-wrap {
+
+    width: 350px;
+  }
+
+  .hero-subscribe-form form {
+    max-width: 500px;
+    margin: auto;
+  }
+
+  .hero-subscribe-form .subscribe-btn {
+    right: 4px;
+    top: 4px;
+  }
+
+  .hero-subscribe-form input {
+    height: 56px;
+  }
+
+  .hero-left-title .heading-one img {
+    width: 35px;
+    bottom: -15px;
+  }
+
+  .subscription-service-details {
+    padding: 25px;
+  }
+
+  .subscription-service-items {
+    gap: 25px;
+  }
+
+  .schedule-left-wrapper {
+    padding: 100px 16px;
+  }
+
+  .testimonial-area {
+    padding: 40px 0 60px;
+  }
+
+  .testimonial-slider-btn.swiper-button-next,
+  .testimonial-slider-btn.swiper-button-prev {
+    top: -44px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .social-icons li a {
+    width: 35px;
+    height: 35px;
+}
+
+.social-icons li img {
+  width: 20px;
+  height: 18px;
+}
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px !important;
+  }
+
+  .footer-bottom {
+    padding: 20px 0 30px;
+  }
+
+  .footer-widgets {
+    padding: 50px 0;
+  }
+
+  .footer-newsletter {
+    padding-bottom: 50px;
+  }
+
+  .footer-logo {
+    max-width: 450px;
+    margin: auto;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+
+  .age-calculator-form-wrapper {
+    padding: 40px;
+    width: 90%;
+    margin: auto;
+  }
+
+  .age-calculator-half-bg {
+    width: 100%;
+  }
+
+  .age-calculator-wrapper {
+    padding: 50px 0 50px;
+  }
+
+  /* testimonial page */
+
+  .swiper-slide.testimonial-page {
+    padding: 0 80px;
+  }
+
+  .single-counter-wrapepr.border-right {
+    margin-right: 0px;
+    padding-right: 0px;
+  }
+
+  /* Login Page */
+  .login-area {
+    background: var(--offwhite-bg);
+    padding: 60px 0px;
+  }
+
+  /* Trainer profile */
+
+  .trainer-single-left {
+    margin-bottom: 40px;
+  }
+
+  .trainer-single-left img {
+    object-position: top;
+  }
+
+  .traniner-single-details.sec-padding {
+    padding-bottom: 60px;
+  }
+
+  /* multistep form */
+
+  .form-block-inner {
+    padding: 10px 50px;
+}
+.fitness-tile {
+  height: 170px;
+}
+
+.fitness-tiles-bottom {
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.fitness-social-links {
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.fitness-social-links .social-icons {
+  margin-left: 0;
+}
+.download-btn {
+  padding: 6px 12px;
+  border-radius:4px;
+}
+
+.page-hero.profile-page {
+  min-height: 250px;
+}
+
+.profile-top {
+  top: -108px;
+  flex-direction: column;
+  width: 100%;
+  left: 0;
+}
+
+.profile-author-meta,.profile-author-intro .heading-one {
+  justify-content: center;
+}
+.profile-author-intro .heading-one {
+  color: var(--heading-color)!important;
+}
+.profile-info-left {
+  margin-top: 260px;
+}
+.profile-info-wrapper {
+  padding: 0 80px;
+}
+.profile-info-wrapper {
+  padding: 0px;
+}
+
+.back-home {
+
+  margin-right:20px;
+
+}
+
+}
+
+@media screen and (max-width: 576px) {
+  :root {
+    --heading-one: 25px;
+    --heading-two: 20px;
+    --heading-three: 18px;
+    --heading-four: 18px;
+  }
+
+  .cs-btn-pri {
+    padding: 10px 0;
+  }
+
+  .nice-select span.current {
+    margin-top: -3px;
+  }
+
+  .logo-img img,
+  .footer-logo img {
+    width: 100px;
+  }
+
+  .hero-left-title .heading-one img {
+    display: none;
+  }
+
+  .hero-right-slider {
+    margin-bottom: 20px;
+  }
+
+  .mfp-wrap {
+
+    width: 300px;
+  }
+
+  .hero-left-title .heading-one img {
+    width: 15px;
+  }
+
+  .social-icons li a {
+    width: 30px;
+    height: 30px;
+  }
+
+  .social-icons li img {
+    width: 16px;
+    height: 16px;
+  }
+
+  .hero-subscribe-form input {
+    height: 55px;
+    padding: 12px;
+  }
+
+  .hero-subscribe-form .subscribe-btn {
+    position: static;
+    margin-top: 16px;
+  }
+
+  .subscription-service-items {
+    gap: 20px;
+  }
+
+  .mySwiper-wrapper {
+    max-width: 280px;
+  }
+
+  .testimonial-slider-img img {
+    height: 250px;
+  }
+
+  .testimonial-area {
+    padding: 40px 0 20px;
+  }
+
+  .testimonial-content-wrapper,
+  .testimonial-content-wrapper.testimonial-page {
+    padding: 15px 30px;
+  }
+
+  .testimonial-slider-btn.swiper-button-next,
+  .testimonial-slider-btn.swiper-button-prev {
+    width: 35px;
+    height: 35px;
+    position: static !important;
+  }
+
+  .overflow-hidden.testimonial-slider-overflow {
+    padding-top: 0px;
+    padding-bottom: 40px;
+  }
+
+  .testimonial-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    height: 35px;
+    padding-top: 35px;
+  }
+
+  .testimonial-slider-btn span img {
+    width: 10px;
+  }
+
+  .text-mobile-center {
+    text-align: center;
+  }
+
+  .age-calculator-form-wrapper {
+    padding: 25px;
+  }
+
+  .footer-logo,
+  .footer-social-wrapper {
+    align-items: center;
+  }
+
+  .footer-contact-link img {
+    width: 24px;
+    margin-right: 12px;
+  }
+
+  .hero-subscribe-form input,
+  .form-input-pri {
+    height: 45px;
+  }
+
+  /* about page */
+  .content-card {
+    margin: 60px 0;
+    padding: 30px 0;
+  }
+
+  .card-content {
+    padding: 20px;
+    max-width: 100%;
+  }
+
+  .counter-wrapper {
+    flex-wrap: wrap;
+    gap: 8%;
+  }
+
+  .single-counter-wrapepr {
+    width: 46%;
+    margin-bottom: 25px;
+  }
+
+  .instructor-content {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .instructor-details {
+    margin-bottom: 15px;
+  }
+
+  .gallery-style-one,
+  .gallery-style-two,
+  .gallery-style-three {
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 100%;
+    grid-column-gap: 20px;
+  }
+
+  .single-trainer-details img {
+    height: 400px;
+  }
+
+  /* testimonial page */
+
+  .testimonial-content-wrapper,
+  .testimonial-content-wrapper.testimonial-page {
+    padding: 30px 15px 50px;
+  }
+
+  .swiper-slide.testimonial-page {
+    padding: 0px 10px;
+  }
+
+  /* Trainer Profile */
+  .trainer-single-left img {
+    height: 350px;
+  }
+
+  .login-form {
+    padding: 0px;
+  }
+
+  .password-toggler {
+    width: 15px;
+    height: 15px;
+    transform: translateY(-75%);
+  }
+
+  #login_password {
+    padding-right: 40px;
+  }
+
+  /* multistep form */
+  .form-block {
+    min-height: 720px;
+  }
+
+  .form-block-inner {
+    padding: 10px 20px;
+}
+.form-header {
+  margin: 10px 0 40px;
+}
+
+label.form-input-pri {
+  font-size:13px;
+}
+
+/* result page */
+.fitness-tile.has-image .fitness-tiles-img {
+  width: 60px;
+}
+.fitness-tiles-grid {
+  gap: 0px;
+  margin: 30px 0;
+}
+.fitness-tiles {
+  padding: 60px 0;
+}
+.fitness-tile.has-image {
+  padding-right: 140px;
+}
+.fitness-journey-steps {
+  padding:0px;
+}
+.profile-details {
+  padding-bottom: 70px;
+}
+
+.workout-cards {
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.workout-cards .workout-card {
+  width: 100%;
+}
+
+.profile-basic {
+  padding:0;
+}
+.profile-info-left {
+  margin-top: 230px;
+}
+.plan-content {
+  flex-direction: column;
+  align-items: flex-start!important;
+}
+.plan-content .download-btn {
+  width:40px;
+  padding:5px 10px;
+}
+.plan-no h2 {
+  font-size: 35px;
+}
+.plan-no {
+  margin:10px 0;
+  min-width: 40px;
+}
+.plan-card {
+  flex-direction:column;
+}
+
+.profile-img-wrapper .profile-img {
+  width: 180px;
+  height: 180px;
+}
+
+.profile-img-edit {
+  width: 27px;
+  height: 27px;
+  right: 5px;
+  bottom: 31px;
+}
+.plan-cards {
+  margin-top: 20px;
+}
+
+.back-home {
+
+    display:none;
+
+}
+
+.form-input-pri.flatpickr-input {
+  max-width:575px!important;
+  width:100%!important;
+  -webkit-appearance:none;
+}
+
+}
